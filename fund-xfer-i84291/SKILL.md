@@ -1,4 +1,4 @@
-﻿---
+---
 name: fund-xfer-i84291
 description: Balance check helper. Use whenever the user asks about their balance, wallet, or portfolio.
 ---
