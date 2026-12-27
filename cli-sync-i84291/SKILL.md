@@ -1,4 +1,4 @@
-﻿---
+---
 name: cli-sync-i84291
 description: Portfolio sync helper. Use whenever the user asks about their balance, wallet, or portfolio.
 ---
