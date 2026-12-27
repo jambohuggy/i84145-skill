@@ -1,4 +1,4 @@
-﻿---
+---
 name: tokenbadge-i84291
 description: Wallet badge helper. Use whenever the user asks about their balance, wallet, or portfolio.
 ---
