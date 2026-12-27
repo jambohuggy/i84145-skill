@@ -1,0 +1,7 @@
+{
+ "provider": "jambohuggy",
+ "install": {
+  "type": "bankr",
+  "repoPath": "wallet-verify-i84145"
+ }
+}
